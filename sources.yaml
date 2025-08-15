@@ -1,0 +1,38 @@
+# Edit these lists to customize your feeds.
+general:
+  - https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en
+  - https://www.apnews.com/apf-topnews?output=rss
+  - https://feeds.bbci.co.uk/news/rss.xml
+
+tech:
+  - https://news.google.com/rss/headlines/section/technology?hl=en&gl=CA&ceid=CA:en
+  - https://feeds.arstechnica.com/arstechnica/index/
+  - https://www.theverge.com/rss/index.xml
+  - https://feeds.feedburner.com/Techcrunch
+  - https://www.wired.com/feed/rss
+
+economy_finance:
+  - https://news.google.com/rss/search?q=economy%20OR%20inflation%20OR%20interest%20rates&hl=en-CA&gl=CA&ceid=CA:en
+  - https://www.reuters.com/finance/rss
+  - https://www.ft.com/?format=rss
+  - https://www.cnbc.com/id/100003114/device/rss/rss.html
+
+robotics_ai:
+  - https://news.google.com/rss/search?q=robotics%20OR%20robots%20OR%20robot%20%22IEEE%20Spectrum%22&hl=en-CA&gl=CA&ceid=CA:en
+  - https://spectrum.ieee.org/rss/robotics
+  - https://www.roboticsbusinessreview.com/feed/
+  - https://www.nature.com/subjects/robotics.rss
+
+# Default tickers shown at the top. Edit in the app sidebar or here.
+watchlist:
+  - NVDA
+  - AAPL
+  - MSFT
+  - TSLA
+  - BTC-USD
+  - ETH-USD
+  - ^GSPC
+  - ^IXIC
+
+# How many articles to pull from each source
+items_per_feed: 8
